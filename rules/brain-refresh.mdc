@@ -1,0 +1,17 @@
+---
+description: Suggest spaced-repetition brain-refresh when reviews are due
+alwaysApply: true
+---
+
+# Brain-Refresh
+
+On the **first message** of a session:
+
+1. Read `~/.cursor/skills/brain-refresh/memory.json`
+2. If `last_refresh_date` is today → do nothing
+3. If any card has `next_review <= today` → suggest:
+   > "We haven't done our brain-refresher today — want to take it now?"
+4. If accepted: read and follow the `brain-refresh` skill (`~/.cursor/skills/brain-refresh/SKILL.md`)
+5. If declined or no cards due: continue normally
+
+Also trigger when the user says `/brain-refresh`.

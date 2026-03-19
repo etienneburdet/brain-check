@@ -1,0 +1,15 @@
+---
+description: Offer a brain-check quiz after completing all task TODOs to reduce cognitive debt
+alwaysApply: true
+---
+
+# Brain-Check
+
+After marking ALL todos as completed for a task, ask the user:
+
+> "Quick brain-check on what we just built? (3-5 questions, ~2 min)"
+
+- If accepted: read and follow the `cognitive-quiz` skill (`~/.cursor/skills/cognitive-quiz/SKILL.md`)
+- If declined: continue normally
+- Match the conversation language; default to English
+- Also trigger when the user says `/brain-check`
